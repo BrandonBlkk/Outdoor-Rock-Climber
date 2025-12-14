@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="34px" height="34px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path d="M 0 0  L 24 0  L 24 24  L 0 24  Z " fill-rule="evenodd" fill="black" id="path6696" />
+    <clipPath id="clip6697">
+      <use xlink:href="#path6696" />
+    </clipPath>
+    <filter x="-50.00%" y="-50.00%" width="200.00%" height="200.00%" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB" id="Filter6698">
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0  " in="SourceGraphic" />
+    </filter>
+  </defs>
+  <g transform="matrix(1 0 0 1 -54 -84 )">
+    <g transform="matrix(1 0 0 1 59 87 )" clip-path="url(#clip6697)" filter="url(#Filter6698)">
+      <path d="M7.82843 10.9999H20V12.9999H7.82843L13.1924 18.3638L11.7782 19.778L4 11.9999L11.7782 4.22168L13.1924 5.63589L7.82843 10.9999Z"></path>
+    </g>
+  </g>
+  <style>svg { filter: drop-shadow(0px 2px 2.5px rgba(0, 0, 0, 0.07058823529411765)); }</style>
+</svg>
